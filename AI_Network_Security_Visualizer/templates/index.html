@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Network Security Visualizer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="/">
+            AI Network Security Visualizer
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/upload">Upload</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/dashboard">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/about">About</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<main class="flex-grow-1">
+
+<div class="container py-5">
+
+    <div class="row align-items-center">
+
+        <!-- Left Side -->
+        <div class="col-lg-5">
+
+            <h1 class="display-3 fw-bold text-primary mb-4">
+
+                AI-Based Network<br>
+
+                Security Visualizer
+
+            </h1>
+
+            <p class="lead">
+
+                Detect malicious network traffic using Machine Learning.
+
+                This project uses the <strong>Random Forest</strong>
+                algorithm trained on the
+                <strong>NSL-KDD Dataset</strong>
+                to classify network traffic into
+                <span class="text-success fw-bold">Normal</span>
+                or
+                <span class="text-danger fw-bold">Attack</span>.
+
+            </p>
+
+            <div class="mt-4">
+
+                <a href="/upload"
+                   class="btn btn-primary btn-lg me-3">
+
+                    Upload Dataset
+
+                </a>
+
+                <a href="/dashboard"
+                   class="btn btn-success btn-lg">
+
+                    View Dashboard
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="col-lg-7 text-center">
+
+            <img src="{{ url_for('static', filename='images/network.png') }}"
+            class="hero-image"
+            alt="Network Security">
+
+        </div>
+
+    </div>
+
+</div>
+
+</main>
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white text-center py-3 mt-auto">
+
+    © 2026 AI-Based Network Security Visualizer
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,201 @@
+/* ======================================
+   AI Network Security Visualizer
+====================================== */
+
+/* ---------- Page Layout ---------- */
+
+html,
+body{
+    height:100%;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:#f4f7fb;
+    color:#333;
+
+    display:flex;
+    flex-direction:column;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar{
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+
+.navbar-brand{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-link{
+    font-size:17px;
+    margin-left:10px;
+}
+
+.nav-link:hover{
+    color:#0dcaf0 !important;
+}
+
+/* ---------- Hero Section ---------- */
+
+.hero{
+    flex:1;
+    display:flex;
+    align-items:center;
+    padding:70px 0;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:800;
+    color:#0d6efd;
+    line-height:1.2;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.8;
+    margin-top:25px;
+}
+
+
+
+.hero-image{
+    width:100%;
+    max-width:900px;   /* Increase image size */
+    height:auto;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+    transition:0.3s ease;
+
+
+}
+
+.hero img:hover{
+    transform:scale(1.05);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn{
+    border-radius:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* ---------- Cards ---------- */
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+.card-header{
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* ---------- Dashboard ---------- */
+
+.stat-card{
+    text-align:center;
+    color:white;
+    padding:25px;
+    border-radius:15px;
+}
+
+.stat-card h2{
+    font-size:38px;
+    font-weight:bold;
+}
+
+.stat-card p{
+    font-size:18px;
+}
+
+.dashboard-image{
+    width:100%;
+    max-height:450px;
+    object-fit:contain;
+}
+
+/* ---------- Upload ---------- */
+
+form{
+    margin-top:20px;
+}
+
+input[type=file]{
+    padding:12px;
+}
+
+/* ---------- Tables ---------- */
+
+.table{
+    background:white;
+}
+
+.table th{
+    background:#0d6efd;
+    color:white;
+}
+
+/* ---------- Images ---------- */
+
+img{
+    border-radius:12px;
+}
+
+/* ---------- Footer ---------- */
+
+footer{
+    margin-top:auto;
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:16px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:768px){
+
+.hero{
+    text-align:center;
+    padding:40px 0;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.hero img{
+    margin-top:35px;
+    max-width:320px;
+}
+
+.navbar-brand{
+    font-size:18px;
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+}
